@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dependency-injection.wp.rs/sitemap.xml
