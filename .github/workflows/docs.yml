@@ -31,6 +31,8 @@ jobs:
           cache-dependency-path: website/package-lock.json
       - run: npm ci
       - run: npm run build
+        env:
+          GA4_MEASUREMENT_ID: ${{ github.ref == 'refs/heads/master' && vars.GA4_MEASUREMENT_ID || '' }}
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/master'
         with:
