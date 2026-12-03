@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://dependency-injection.wp.rs/sitemap.xml
+Sitemap: https://dependency-injection.wp.rs/sr/sitemap.xml

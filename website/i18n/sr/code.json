@@ -1,0 +1,242 @@
+{
+  "home.modules.title": {
+    "message": "Moduli i pokretanje"
+  },
+  "home.modules.detail": {
+    "message": "Povežite servise, uvezite module i odredite kada se dodatak pokreće."
+  },
+  "home.hooks.title": {
+    "message": "Obrađivači i kuke"
+  },
+  "home.hooks.detail": {
+    "message": "Povežite PHP metode sa akcijama i filterima i prosledite im potrebne zavisnosti."
+  },
+  "home.integrations.title": {
+    "message": "Integracije sa WordPressom"
+  },
+  "home.integrations.detail": {
+    "message": "Registrujte AJAX povratne funkcije, REST rute i WP-CLI komande."
+  },
+  "home.title": {
+    "message": "Ubrizgavanje zavisnosti za WordPress"
+  },
+  "home.description": {
+    "message": "Napravite WordPress dodatak uz XWP-DI v{version}. Naučite kako da prosledite servise obrađivačima, registrujete kuke pomoću PHP atributa i podesite module."
+  },
+  "home.release": {
+    "message": "Stabilno izdanje · v{version}"
+  },
+  "home.heading": {
+    "message": "Ubrizgavanje zavisnosti {platform}"
+  },
+  "home.platform": {
+    "message": "za WordPress."
+  },
+  "home.intro": {
+    "message": "Povežite WordPress akcije i filtere sa PHP klasama. Opišite kuke atributima, a kontejner će svakom obrađivaču proslediti servise koji su mu potrebni."
+  },
+  "home.quickstart": {
+    "message": "Napravite prvi dodatak"
+  },
+  "home.reference": {
+    "message": "API referenca"
+  },
+  "home.guides": {
+    "message": "Vodiči za programere"
+  },
+  "share.imageAlt": {
+    "message": "Ubrizgavanje zavisnosti za WordPress. Dokumentacija za stabilnu verziju XWP-DI v1 sa plavom ikonom xWP."
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Zatvorite obaveštenje"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Vratite se na vrh"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Kopirano"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Kopirajte"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Kopirajte kod"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Uključite ili isključite prelom redova"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Skupite odeljak „{label}“"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Proširite odeljak „{label}“"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Došlo je do greške pri prikazu stranice."
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Pokušajte ponovo"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(otvara se u novoj kartici)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Glavni meni"
+  },
+  "theme.NotFound.p1": {
+    "message": "Nismo pronašli stranicu koju tražite."
+  },
+  "theme.NotFound.p2": {
+    "message": "Ako ste došli preko veze sa drugog sajta, obavestite vlasnika tog sajta da veza vodi na nepostojeću stranicu."
+  },
+  "theme.NotFound.title": {
+    "message": "Stranica nije pronađena"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Na ovoj stranici"
+  },
+  "theme.admonition.caution": {
+    "message": "Oprez"
+  },
+  "theme.admonition.danger": {
+    "message": "Opasnost"
+  },
+  "theme.admonition.info": {
+    "message": "Informacija"
+  },
+  "theme.admonition.note": {
+    "message": "Napomena"
+  },
+  "theme.admonition.tip": {
+    "message": "Savet"
+  },
+  "theme.admonition.warning": {
+    "message": "Upozorenje"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Promenite temu prikaza (trenutno je izabrana {mode})"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "tamna tema"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "svetla tema"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "sistemska tema"
+  },
+  "theme.common.editThisPage": {
+    "message": "Uredite ovu stranicu"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Veza do odeljka „{heading}“"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Pređite na glavni sadržaj"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Ovaj nacrt je dostupan samo tokom lokalnog razvoja."
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Nacrt stranice"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Ovu stranicu možete da otvorite direktnom vezom. Pretraživači je ne indeksiraju."
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Stranica je skrivena iz navigacije"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} stavka|{count} stavke|{count} stavki"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Početna stranica"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Putanja do stranice"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Kretanje kroz dokumentaciju"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Sledeće"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Prethodno"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Zatvorite meni"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Skupite bočni meni"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Skupite bočni meni"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Proširite bočni meni"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Proširite bočni meni"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Sadržaj dokumentacije"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Otvorite ili zatvorite meni"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} sa oznakom „{tagName}“"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} dokument|{count} dokumenta|{count} dokumenata"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Verzija {versionLabel}"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "najnovije izdanje"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Za trenutno stabilnu verziju pogledajte {latestVersionLink} ({versionLabel})."
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Dokumentacija za {siteTitle} {versionLabel} više se ne ažurira."
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Ovo je radna verzija dokumentacije za {siteTitle} ({versionLabel})."
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " {date}"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " · {user}"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Poslednja izmena{atDate}{byUser}"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Skupite meni"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Proširite meni"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Jezici"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Nazad na glavni meni"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Verzije"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Oznake"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Pogledajte sve oznake"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Oznake"
+  }
+}

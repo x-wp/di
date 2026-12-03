@@ -11,7 +11,6 @@ for (const release of releases) {
 }
 
 const measurementID = process.env.GA4_MEASUREMENT_ID?.trim();
-const socialImageAlt = 'XWP-DI stable v1 documentation for WordPress, with the blue xWP icon.';
 
 if (measurementID && !/^G-[A-Z0-9]+$/.test(measurementID)) {
   throw new Error('GA4_MEASUREMENT_ID must be a Google Analytics web stream ID beginning with G-.');
@@ -27,8 +26,11 @@ module.exports = {
   trailingSlash: true,
   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
-    localeConfigs: { en: { htmlLang: 'en-US' } },
+    locales: ['en', 'sr'],
+    localeConfigs: {
+      en: { label: 'English', htmlLang: 'en-US' },
+      sr: { label: 'Srpski', htmlLang: 'sr-RS' },
+    },
   },
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'throw',
@@ -47,19 +49,16 @@ module.exports = {
       blog: false,
       gtag: measurementID ? { trackingID: measurementID } : false,
       theme: { customCss: require.resolve('./src/css/custom.css') },
-      sitemap: { ignorePatterns: ['/404.html'] },
+      sitemap: { ignorePatterns: ['**/404.html'] },
     }],
   ],
   themeConfig: {
-    image: 'img/social-card.png',
     metadata: [
       { property: 'og:site_name', content: 'XWP-DI' },
       { property: 'og:type', content: 'website' },
       { property: 'og:image:type', content: 'image/png' },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
-      { property: 'og:image:alt', content: socialImageAlt },
-      { name: 'twitter:image:alt', content: socialImageAlt },
     ],
     colorMode: { respectPrefersColorScheme: true },
     navbar: {
@@ -69,6 +68,7 @@ module.exports = {
         { type: 'docSidebar', sidebarId: 'guides', label: 'Guides', position: 'left' },
         { type: 'doc', docId: 'reference', label: 'API reference', position: 'left' },
         { type: 'docsVersionDropdown', position: 'right' },
+        { type: 'localeDropdown', position: 'right' },
         { href: 'https://github.com/x-wp/di', label: 'GitHub', position: 'right' },
       ],
     },

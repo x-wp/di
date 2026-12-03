@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "start": "docusaurus start",
+    "prebuild": "node scripts/check-serbian-docs.mjs",
     "build": "docusaurus build",
     "serve": "docusaurus serve",
     "docs:version": "docusaurus docs:version"
