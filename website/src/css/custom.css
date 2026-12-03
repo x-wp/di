@@ -1,38 +1,46 @@
 @import '@fontsource-variable/dm-sans/wght.css';
 
 :root {
+  /* Oblak web palette, from the brand manual and templates/_base/tokens.css. */
+  --oblak-blue: #0049ff;
+  --oblak-navy: #001e68;
+  --oblak-cyan: #00b4f8;
+  --oblak-grey: #e5e5e5;
+  --oblak-grey-light: #f6f6f6;
   --ifm-font-family-base: 'DM Sans Variable', system-ui, sans-serif;
   --ifm-heading-font-family: var(--ifm-font-family-base);
-  --ifm-color-primary: #5541a4;
-  --ifm-color-primary-dark: #4c3a94;
-  --ifm-color-primary-darker: #48378b;
-  --ifm-color-primary-darkest: #3a2d72;
-  --ifm-color-primary-light: #614aba;
-  --ifm-color-primary-lighter: #6954be;
-  --ifm-color-primary-lightest: #8270cb;
-  --ifm-font-color-base: #242334;
-  --ifm-background-color: #fcfcff;
+  --ifm-color-primary: var(--oblak-blue);
+  --ifm-color-primary-dark: color-mix(in srgb, var(--oblak-blue) 80%, var(--oblak-navy));
+  --ifm-color-primary-darker: color-mix(in srgb, var(--oblak-blue) 60%, var(--oblak-navy));
+  --ifm-color-primary-darkest: var(--oblak-navy);
+  --ifm-color-primary-light: color-mix(in srgb, var(--oblak-blue) 85%, white);
+  --ifm-color-primary-lighter: color-mix(in srgb, var(--oblak-blue) 72%, white);
+  --ifm-color-primary-lightest: color-mix(in srgb, var(--oblak-blue) 60%, white);
+  --ifm-font-color-base: #1a1f2e;
+  --ifm-heading-color: var(--oblak-navy);
+  --ifm-background-color: white;
   --ifm-navbar-shadow: none;
   --ifm-heading-font-weight: 680;
-  --docs-border: #dcdbe6;
-  --docs-muted: #59596d;
-  --docs-surface: #f2f1f9;
+  --docs-border: var(--oblak-grey);
+  --docs-muted: #59606e;
+  --docs-surface: var(--oblak-grey-light);
 }
-[data-theme='dark'] {
-  --ifm-color-primary: #bfafff;
-  --ifm-color-primary-dark: #ad97fa;
-  --ifm-color-primary-darker: #a68ef7;
-  --ifm-color-primary-darkest: #9375f0;
-  --ifm-color-primary-light: #cdc1ff;
-  --ifm-color-primary-lighter: #d6ceff;
-  --ifm-color-primary-lightest: #e6e1ff;
-  --ifm-font-color-base: #ecebf4;
-  --ifm-background-color: #181823;
-  --ifm-navbar-background-color: #1d1d2a;
-  --ifm-background-surface-color: #20202e;
-  --docs-border: #3c3b50;
-  --docs-muted: #b7b5c8;
-  --docs-surface: #252435;
+:root[data-theme='dark'] {
+  --ifm-color-primary: var(--oblak-cyan);
+  --ifm-color-primary-dark: color-mix(in srgb, var(--oblak-cyan) 90%, var(--oblak-navy));
+  --ifm-color-primary-darker: color-mix(in srgb, var(--oblak-cyan) 80%, var(--oblak-navy));
+  --ifm-color-primary-darkest: color-mix(in srgb, var(--oblak-cyan) 70%, var(--oblak-navy));
+  --ifm-color-primary-light: color-mix(in srgb, var(--oblak-cyan) 80%, white);
+  --ifm-color-primary-lighter: color-mix(in srgb, var(--oblak-cyan) 65%, white);
+  --ifm-color-primary-lightest: color-mix(in srgb, var(--oblak-cyan) 50%, white);
+  --ifm-font-color-base: var(--oblak-grey);
+  --ifm-heading-color: var(--oblak-grey-light);
+  --ifm-background-color: #10192f;
+  --ifm-navbar-background-color: #15213c;
+  --ifm-background-surface-color: #1a2947;
+  --docs-border: #384a68;
+  --docs-muted: #bdc8d8;
+  --docs-surface: var(--ifm-background-surface-color);
 }
 .navbar { border-bottom: 1px solid var(--docs-border); }
 .navbar__title { font-weight: 800; letter-spacing: -.045em; font-size: 1.18rem; }
@@ -40,4 +48,4 @@
 .markdown h1 { line-height: 1.12; }
 .markdown table { font-size: .95rem; }
 .button--primary { --ifm-button-color: #fff; }
-[data-theme='dark'] .button--primary { --ifm-button-color: #181823; }
+[data-theme='dark'] .button--primary { --ifm-button-color: var(--oblak-navy); }

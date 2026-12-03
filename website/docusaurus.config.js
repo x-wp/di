@@ -1,4 +1,14 @@
 const { themes } = require('prism-react-renderer');
+const releases = require('./versions.json');
+
+// The first snapshot in each major owns its short URL, such as /v1/.
+const docsVersions = {};
+const publishedMajors = new Set();
+for (const release of releases) {
+  const major = release.split('.')[0];
+  docsVersions[release] = { path: `v${publishedMajors.has(major) ? release : major}` };
+  publishedMajors.add(major);
+}
 
 const measurementID = process.env.GA4_MEASUREMENT_ID?.trim();
 const socialImageAlt = 'XWP-DI stable v1 documentation for WordPress, with the blue xWP icon.';
@@ -28,7 +38,12 @@ module.exports = {
   ],
   presets: [
     ['classic', {
-      docs: { routeBasePath: 'v1', sidebarPath: require.resolve('./sidebars.js') },
+      docs: {
+        routeBasePath: '/',
+        sidebarPath: require.resolve('./sidebars.js'),
+        includeCurrentVersion: process.env.NODE_ENV === 'development',
+        versions: docsVersions,
+      },
       blog: false,
       gtag: measurementID ? { trackingID: measurementID } : false,
       theme: { customCss: require.resolve('./src/css/custom.css') },
@@ -51,8 +66,9 @@ module.exports = {
       title: 'XWP-DI',
       logo: { src: 'img/xwp-icon.svg', width: 32, height: 32 },
       items: [
-        { type: 'docSidebar', sidebarId: 'v1', label: 'Guides', position: 'left' },
-        { to: '/v1/reference/', label: 'API reference', position: 'left' },
+        { type: 'docSidebar', sidebarId: 'guides', label: 'Guides', position: 'left' },
+        { type: 'doc', docId: 'reference', label: 'API reference', position: 'left' },
+        { type: 'docsVersionDropdown', position: 'right' },
         { href: 'https://github.com/x-wp/di', label: 'GitHub', position: 'right' },
       ],
     },

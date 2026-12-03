@@ -1,6 +1,8 @@
 import React from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
+import useBaseUrl from '@docusaurus/useBaseUrl';
+import { useLatestVersion } from '@docusaurus/plugin-content-docs/client';
 import CodeBlock from '@theme/CodeBlock';
 import styles from './index.module.css';
 
@@ -21,17 +23,23 @@ const chapters = [
 ];
 
 export default function Home() {
+  const stable = useLatestVersion();
+  const icon = useBaseUrl('/img/xwp-icon.svg');
+
   return (
-    <Layout title="Dependency injection for WordPress" description="Build WordPress plugins with XWP-DI v1.10.0. Learn how to inject services, register hooks with PHP attributes, and configure modules.">
+    <Layout title="Dependency injection for WordPress" description={`Build WordPress plugins with XWP-DI v${stable.name}. Learn how to inject services, register hooks with PHP attributes, and configure modules.`}>
       <main className={styles.main}>
         <section className={styles.hero} aria-labelledby="intro">
           <div>
-            <a className={styles.release} href="https://github.com/x-wp/di/releases/tag/v1.10.0">Stable release · v1.10.0</a>
+            <div className={styles.identity}>
+              <img className={styles.icon} src={icon} width="88" height="88" alt="xWP" />
+              <a className={styles.release} href={`https://github.com/x-wp/di/releases/tag/v${stable.name}`}>Stable release · v{stable.name}</a>
+            </div>
             <h1 id="intro">Dependency injection <span>for WordPress.</span></h1>
             <p className={styles.lede}>Connect WordPress actions and filters to PHP classes. Declare hooks with attributes and let the container supply the services each handler needs.</p>
             <div className={styles.actions}>
-              <Link className="button button--primary" to="/v1/">Build your first plugin</Link>
-              <Link className={styles.secondary} to="/v1/reference/">API reference</Link>
+              <Link className="button button--primary" to={`${stable.path}/`}>Build your first plugin</Link>
+              <Link className={styles.secondary} to={`${stable.path}/reference/`}>API reference</Link>
             </div>
           </div>
           <div className={styles.sample}>
@@ -43,7 +51,7 @@ export default function Home() {
           <h2 id="guides-heading">Developer guides</h2>
           <div className={styles.chapters}>
             {chapters.map(({ path, title, detail }) => (
-              <Link key={path} className={styles.chapter} to={`/v1/${path}/`}>
+              <Link key={path} className={styles.chapter} to={`${stable.path}/${path}/`}>
                 <h3>{title}</h3><p>{detail}</p>
               </Link>
             ))}

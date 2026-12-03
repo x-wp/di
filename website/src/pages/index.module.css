@@ -8,9 +8,11 @@
   grid-template-columns: 1fr 1.05fr;
   align-items: center;
   gap: clamp(2rem, 4vw, 4rem);
-  padding: clamp(3.5rem, 8vw, 7.5rem) 0;
+  padding: clamp(3rem, 5vw, 5rem) 0;
 }
 .hero > * { min-width: 0; }
+.identity { display: flex; align-items: center; gap: 1rem; }
+.icon { width: clamp(4rem, 7vw, 5.5rem); height: auto; }
 .release, .filename {
   font: 500 .86rem/1.5 var(--ifm-font-family-monospace);
 }

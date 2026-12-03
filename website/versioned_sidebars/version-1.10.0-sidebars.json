@@ -1,0 +1,16 @@
+{
+  "guides": [
+    "quickstart",
+    {
+      "type": "category",
+      "label": "Guides",
+      "collapsed": false,
+      "items": [
+        "modules",
+        "hooks",
+        "integrations"
+      ]
+    },
+    "reference"
+  ]
+}

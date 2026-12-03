@@ -5,7 +5,8 @@
   "scripts": {
     "start": "docusaurus start",
     "build": "docusaurus build",
-    "serve": "docusaurus serve"
+    "serve": "docusaurus serve",
+    "docs:version": "docusaurus docs:version"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.2",
