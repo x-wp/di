@@ -21,6 +21,7 @@
     }
   ],
   "support": {
+    "docs": "https://dependency-injection.wp.rs/v1/",
     "source": "https://github.com/x-wp",
     "issues": "https://github.com/x-wp/di/issues",
     "email": "podrska@oblak.studio"
