@@ -1,5 +1,6 @@
 const { themes } = require('prism-react-renderer');
 const releases = require('./versions.json');
+const siteUrl = new URL('https://dependency-injection.wp.rs');
 
 // The first snapshot in each major owns its short URL, such as /v1/.
 const docsVersions = {};
@@ -21,7 +22,7 @@ module.exports = {
   title: 'XWP-DI',
   tagline: 'Dependency injection for WordPress',
   favicon: 'img/xwp-icon.svg',
-  url: 'https://dependency-injection.wp.rs',
+  url: siteUrl.origin,
   baseUrl: '/',
   trailingSlash: true,
   i18n: {
@@ -35,6 +36,12 @@ module.exports = {
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'throw',
   markdown: { hooks: { onBrokenMarkdownLinks: 'throw' } },
+  scripts: process.env.NODE_ENV === 'production' ? [{
+    src: 'https://analytics.oblak.host/script.js',
+    defer: true,
+    'data-website-id': 'e9141096-a299-44ea-bcde-28589acc253d',
+    'data-domains': siteUrl.hostname,
+  }] : [],
   headTags: [
     { tagName: 'link', attributes: { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' } },
   ],

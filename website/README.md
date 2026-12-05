@@ -31,7 +31,11 @@ Changes to the site build on pull requests targeting `master`. Merging those cha
 
 For the first launch, set the custom domain in Pages and point its DNS CNAME to `x-wp.github.io`. Once HTTPS serves the site, update the package documentation links and submit both `/sitemap.xml` and `/sr/sitemap.xml` in the verified Search Console property.
 
-## Google Analytics
+## Analytics
+
+Production builds include Oblak's Umami tracker for both languages. It records visits on `dependency-injection.wp.rs` and tracks client-side guide navigation automatically. Localhost and preview domains are excluded from the dashboard. After deployment, open a guide and follow a sidebar link to check both page paths in Umami.
+
+### Optional Google Analytics
 
 Set the GitHub Actions **repository variable** `GA4_MEASUREMENT_ID` to the public measurement ID of the GA4 web stream for `dependency-injection.wp.rs`. Run the Documentation workflow on `master` after changing the variable. The tag is included at build time. Pull request builds and local builds with the variable unset omit it.
 
