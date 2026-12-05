@@ -29,7 +29,7 @@ The version command also copies Serbian drafts and their sidebar translations in
 
 Changes to the site build on pull requests targeting `master`. Merging those changes into `master` deploys the production build to GitHub Pages. The site is configured for `https://dependency-injection.wp.rs/`.
 
-For the first launch, set the custom domain in Pages and point its DNS CNAME to `x-wp.github.io`. Once HTTPS serves the site, update the package documentation links and submit both `/sitemap.xml` and `/sr/sitemap.xml` in the verified Search Console property.
+The custom domain uses a DNS-only CNAME to `x-wp.github.io`. The English and Serbian sitemaps are published at `/sitemap.xml` and `/sr/sitemap.xml`, respectively. Both are listed in `/robots.txt` for search engines.
 
 ## Analytics
 
