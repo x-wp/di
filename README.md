@@ -121,4 +121,4 @@ You can find the examples in the [examples](https://github.com/x-wp/di/tree/mast
 
 ## Documentation
 
-For more information, please refer to the [official documentation](https://extended.wp.rs/dependency-injection).
+Build a working WordPress plugin with the [v1 quickstart](website/versioned_docs/version-1.10.0/quickstart.md), or look up helpers and decorators in the [v1 API reference](website/versioned_docs/version-1.10.0/reference.md). To browse the Docusaurus site locally, follow the [documentation site instructions](website/README.md).
